@@ -6,6 +6,8 @@
 
 <p align="center">業務の「めんどうな手作業」を、自動化と小さなツールで減らす開発工房です。<br>手作業を片付けて、お客さまの「ひま（自由な時間）」をつくります。</p>
 
+<p align="center"><a href="https://himatsukuri-kobo.github.io/"><b>ポートフォリオサイトを見る →</b></a></p>
+
 ---
 
 ## できること
@@ -14,27 +16,25 @@
 | --- | --- | --- |
 | 📊 | **スプレッドシート・Excel の自動化** | 集計・転記・帳票（PDF）の作成・定期メール（Google Apps Script・Python） |
 | 🗓️ | **小さなお店・会社の業務 Web ツール** | 予約・申込み・在庫・顧客の管理画面（C# / ASP.NET Core） |
-| 🤖 | **AI を使った業務の自動化** | 問い合わせの分類と返信の下書き、文書の要約（Claude） |
+| 🤖 | **AI を使った業務の自動化** | 問い合わせの分類と返信の下書き、社内マニュアルの Q&A（Claude） |
+| 💬 | **LINE 連携** | よくある質問への自動返信、予約の前日リマインド |
 
 Web システムの開発 7年（バックエンド・C# が中心）。AI を使って、速く・ていねいに作ります。
 
-## 実績用のデモ
+## 実績用のデモ（8件）
 
-### [予約管理ツール（ASP.NET Core）](https://github.com/himatsukuri-kobo/booking-manager)
+| デモ | 中身 | 技術 |
+| --- | --- | --- |
+| [予約管理ツール](https://github.com/himatsukuri-kobo/booking-manager) | 3業種に切り替えられる Web 予約。指名・定員・確認メール・変更キャンセル・ホットペッパー/楽天の予約の一元管理 | C# / ASP.NET Core |
+| [在庫・発注の管理](https://github.com/himatsukuri-kobo/inventory-manager) | 発注点アラート、発注リストと発注書、タブレットで棚卸 | C# / Blazor |
+| [売上日報の週報 自動作成](https://github.com/himatsukuri-kobo/gas-sales-report) | 日報を週ごとに集計し、PDF の週報を毎週自動でメール | Google Apps Script |
+| [見積書・請求書の自動作成](https://github.com/himatsukuri-kobo/gas-invoice) | 一覧からインボイス制度対応の PDF を作ってメール | Google Apps Script |
+| [フォームの自動仕分け・通知](https://github.com/himatsukuri-kobo/gas-form-router) | フォームの回答を仕分け、担当を割り振って Slack・Chatwork へ | Google Apps Script |
+| [問い合わせの分類・返信の下書き](https://github.com/himatsukuri-kobo/inquiry-assistant) | 問い合わせを振り分けて返信の下書きを作る | Python / Claude |
+| [社内マニュアル AI チャット](https://github.com/himatsukuri-kobo/manual-qa) | 規程・マニュアルから出典つきで答える（RAG） | Python / Claude |
+| [LINE 自動応答と前日リマインド](https://github.com/himatsukuri-kobo/line-assistant) | よくある質問への自動返信、予約の前日にお知らせ | TypeScript / LINE |
 
-ヨガ教室・美容室・整体院の3業種に切り替えられる Web 予約。担当の指名・クラスの定員・確認メールと前日のお知らせ・お客さん自身の変更キャンセル・電話予約、ホットペッパービューティー／楽天ビューティの予約も通知メールから取り込んで一元管理。
-
-<img src="https://raw.githubusercontent.com/himatsukuri-kobo/booking-manager/main/docs/screenshots/salon/00-top-pc.jpg" width="49%" alt="美容室のトップページ"> <img src="https://raw.githubusercontent.com/himatsukuri-kobo/booking-manager/main/docs/screenshots/salon/33-admin-report.png" width="49%" alt="予約経路ごとの集計">
-
-### [売上日報の週報自動化（Google Apps Script）](https://github.com/himatsukuri-kobo/gas-sales-report)
-
-日報シートを週ごとに集計し、PDF の週報を作って毎週月曜の朝にメールで自動送信。毎週30分の手作業が0分に。
-
-### [問い合わせの分類・返信の下書き（AI）](https://github.com/himatsukuri-kobo/inquiry-assistant)
-
-問い合わせメールをカテゴリと緊急度に振り分け、返信の下書きを作成。企業向けは Claude API、個人向けはお客さま自身の Claude の契約で動くコマンド版。
-
-<img src="https://raw.githubusercontent.com/himatsukuri-kobo/inquiry-assistant/main/docs/screenshots/02_complaint.png" width="70%" alt="問い合わせの分類と返信の下書き">
+<img src="https://raw.githubusercontent.com/himatsukuri-kobo/booking-manager/main/docs/screenshots/salon/00-top-pc.jpg" width="49%" alt="予約管理ツール（美容室）"> <img src="https://raw.githubusercontent.com/himatsukuri-kobo/inventory-manager/main/docs/screenshots/01-dashboard.png" width="49%" alt="在庫・発注の管理">
 
 ## 進め方
 
