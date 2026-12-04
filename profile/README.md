@@ -23,16 +23,16 @@
 
 ## 実績用のデモ（8件）
 
-| デモ | 中身 | 技術 |
-| --- | --- | --- |
-| [予約管理ツール](https://github.com/himatsukuri-kobo/booking-manager) | 3業種に切り替えられる Web 予約。指名・定員・確認メール・変更キャンセル・ホットペッパー/楽天の予約の一元管理 | C# / ASP.NET Core |
-| [在庫・発注の管理](https://github.com/himatsukuri-kobo/inventory-manager) | 発注点アラート、発注リストと発注書、タブレットで棚卸 | C# / Blazor |
-| [売上日報の週報 自動作成](https://github.com/himatsukuri-kobo/gas-sales-report) | 日報を週ごとに集計し、PDF の週報を毎週自動でメール | Google Apps Script |
-| [見積書・請求書の自動作成](https://github.com/himatsukuri-kobo/gas-invoice) | 一覧からインボイス制度対応の PDF を作ってメール | Google Apps Script |
-| [フォームの自動仕分け・通知](https://github.com/himatsukuri-kobo/gas-form-router) | フォームの回答を仕分け、担当を割り振って Slack・Chatwork へ | Google Apps Script |
-| [問い合わせの分類・返信の下書き](https://github.com/himatsukuri-kobo/inquiry-assistant) | 問い合わせを振り分けて返信の下書きを作る | Python / Claude |
-| [社内マニュアル AI チャット](https://github.com/himatsukuri-kobo/manual-qa) | 規程・マニュアルから出典つきで答える（RAG） | Python / Claude |
-| [LINE 自動応答と前日リマインド](https://github.com/himatsukuri-kobo/line-assistant) | よくある質問への自動返信、予約の前日にお知らせ | TypeScript / LINE |
+| デモ | 中身 | 技術 | 触る |
+| --- | --- | --- | --- |
+| [予約管理ツール](https://github.com/himatsukuri-kobo/booking-manager) | 3業種に切り替えられる Web 予約。指名・定員・確認メール・変更キャンセル・ホットペッパー/楽天の予約の一元管理 | C# / ASP.NET Core | [▶ デモ](https://himatsukuri-kobo.github.io/demos/booking-manager/) |
+| [在庫・発注の管理](https://github.com/himatsukuri-kobo/inventory-manager) | 発注点アラート、発注リストと発注書、タブレットで棚卸 | C# / Blazor | [▶ デモ](https://himatsukuri-kobo.github.io/demos/inventory-manager/) |
+| [売上日報の週報 自動作成](https://github.com/himatsukuri-kobo/gas-sales-report) | 日報を週ごとに集計し、PDF の週報を毎週自動でメール | Google Apps Script | [▶ デモ](https://himatsukuri-kobo.github.io/demos/gas-sales-report/) |
+| [見積書・請求書の自動作成](https://github.com/himatsukuri-kobo/gas-invoice) | 一覧からインボイス制度対応の PDF を作ってメール | Google Apps Script | [▶ デモ](https://himatsukuri-kobo.github.io/demos/gas-invoice/) |
+| [フォームの自動仕分け・通知](https://github.com/himatsukuri-kobo/gas-form-router) | フォームの回答を仕分け、担当を割り振って Slack・Chatwork へ | Google Apps Script | [▶ デモ](https://himatsukuri-kobo.github.io/demos/gas-form-router/) |
+| [問い合わせの分類・返信の下書き](https://github.com/himatsukuri-kobo/inquiry-assistant) | 問い合わせを振り分けて返信の下書きを作る | Python / Claude | [▶ デモ](https://himatsukuri-kobo.github.io/demos/inquiry-assistant/) |
+| [社内マニュアル AI チャット](https://github.com/himatsukuri-kobo/manual-qa) | 規程・マニュアルから出典つきで答える（RAG） | Python / Claude | [▶ デモ](https://himatsukuri-kobo.github.io/demos/manual-qa/) |
+| [LINE 自動応答と前日リマインド](https://github.com/himatsukuri-kobo/line-assistant) | よくある質問への自動返信、予約の前日にお知らせ | TypeScript / LINE | [▶ デモ](https://himatsukuri-kobo.github.io/demos/line-assistant/) |
 
 <img src="https://raw.githubusercontent.com/himatsukuri-kobo/booking-manager/main/docs/screenshots/salon/00-top-pc.jpg" width="49%" alt="予約管理ツール（美容室）"> <img src="https://raw.githubusercontent.com/himatsukuri-kobo/inventory-manager/main/docs/screenshots/01-dashboard.png" width="49%" alt="在庫・発注の管理">
 
